@@ -12,7 +12,7 @@ on:
 jobs:
 
   buildMac:
-    runs-on: macos-latest
+    runs-on: macos-15-intel
   
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
